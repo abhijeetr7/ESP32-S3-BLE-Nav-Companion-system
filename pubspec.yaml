@@ -1,0 +1,32 @@
+name: nav_companion
+description: >-
+  BLE companion app for the ESP32-S3 Nav Companion device: turn-by-turn
+  navigation mirroring, caller ID and media control over the GATT profile
+  defined in docs/BLE_PROTOCOL.md.
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.2.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  # BLE central role (Android + iOS)
+  flutter_blue_plus: ^1.31.0
+  # GPS position stream for API-based routing sources
+  geolocator: ^11.0.0
+  # Mapbox Directions + Geocoding REST APIs
+  http: ^1.2.0
+  # Persisted settings (API keys, units, brightness)
+  shared_preferences: ^2.2.0
+  # ChangeNotifier wiring
+  provider: ^6.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true

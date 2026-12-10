@@ -1,6 +1,9 @@
+<<<<<<< HEAD
 # ESP32-S3-BLE-Nav-Companion-system
 I built the complete ESP32-S3 BLE Nav Companion system, firmware, phone app, protocol spec, tooling, and full engineering docs, as a self-contained repo, verified end-to-end in the sandbox.
 
+=======
+>>>>>>> d79f5dc (ESP32-S3 BLE Nav Companion: firmware, Flutter app, protocol, docs)
 # Deliverables — ESP32-S3 BLE Nav Companion
 
 **Repo:** `esp32-nav-companion/` — also packed as `esp32-nav-companion.zip` (same content, no build artifacts).
