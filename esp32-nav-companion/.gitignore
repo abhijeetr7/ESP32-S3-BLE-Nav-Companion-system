@@ -1,0 +1,43 @@
+# --- PlatformIO / ESP32 firmware ---
+firmware/.pio/
+firmware/.vscode/.browse.c_cpp.db*
+firmware/.vscode/c_cpp_properties.json
+firmware/.vscode/ipch
+*.elf
+*.bin
+*.uf2
+*.hex
+*.map
+.pio/
+
+# --- Flutter / Dart ---
+app/.dart_tool/
+app/.packages
+app/.flutter-plugins
+app/.flutter-plugins-dependencies
+app/.pub-cache/
+app/.pub/
+app/.metadata
+app/build/
+app/android/.gradle/
+app/android/local.properties
+app/android/app/.cxx/
+app/ios/Pods/
+app/ios/Flutter/Generated.xcconfig
+app/ios/Flutter/flutter_export_environment.sh
+app/.idea/
+*.iml
+*.ipr
+*.iws
+.idea/
+*.log
+
+# --- Python tools ---
+__pycache__/
+*.pyc
+.venv/
+
+# --- OS junk ---
+.DS_Store
+Thumbs.db
+*~
